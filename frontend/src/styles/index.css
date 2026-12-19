@@ -1,0 +1,48 @@
+/* Bootstrap sizes everything in rem, so this scales text, inputs and buttons together (default is 16px) */
+html {
+  font-size: 18px;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+.content-width {
+  max-width: 1080px;
+}
+
+.app-header {
+  background: linear-gradient(90deg, #1f3a60, #2b5797);
+}
+
+.search-icon {
+  color: #6c757d;
+}
+
+.results-status {
+  min-height: 3.25rem;
+}
+
+.results-table td,
+.results-table th {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.results-table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.is-loading {
+  opacity: 0.55;
+  transition: opacity 0.15s ease-in-out;
+}
